@@ -1,0 +1,31 @@
+event_name,event_type,date,location,description
+Sports Event #1,training,2026-05-24 02:20:17.010045,Abuja Stadium,University of Delta Sports Event
+Sports Event #2,league_match,2026-05-25 02:20:17.010215,Abuja Stadium,University of Delta Sports Event
+Sports Event #3,competition,2026-06-09 02:20:17.010266,Ibadan Sports Center,University of Delta Sports Event
+Sports Event #4,tournament,2026-06-05 02:20:17.010305,Benin Arena,University of Delta Sports Event
+Sports Event #5,league_match,2026-06-23 02:20:17.010342,Benin Arena,University of Delta Sports Event
+Sports Event #6,training,2026-04-12 02:20:17.010379,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #7,competition,2026-05-07 02:20:17.010417,Kano Olympic Stadium,University of Delta Sports Event
+Sports Event #8,tournament,2026-03-30 02:20:17.010453,Lagos Sports Complex,University of Delta Sports Event
+Sports Event #9,league_match,2026-04-23 02:20:17.010488,Abuja Stadium,University of Delta Sports Event
+Sports Event #10,training,2026-04-30 02:20:17.010523,Lagos Sports Complex,University of Delta Sports Event
+Sports Event #11,league_match,2026-04-23 02:20:17.010559,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #12,league_match,2026-03-16 02:20:17.010594,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #13,league_match,2026-03-07 02:20:17.010632,Ibadan Sports Center,University of Delta Sports Event
+Sports Event #14,training,2026-03-15 02:20:17.010680,Kano Olympic Stadium,University of Delta Sports Event
+Sports Event #15,league_match,2026-03-22 02:20:17.010768,Ibadan Sports Center,University of Delta Sports Event
+Sports Event #16,training,2026-06-11 02:20:17.010814,Kano Olympic Stadium,University of Delta Sports Event
+Sports Event #17,league_match,2026-05-22 02:20:17.010851,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #18,competition,2026-05-03 02:20:17.010888,Benin Arena,University of Delta Sports Event
+Sports Event #19,league_match,2026-03-20 02:20:17.010924,Benin Arena,University of Delta Sports Event
+Sports Event #20,training,2026-03-21 02:20:17.010961,Lagos Sports Complex,University of Delta Sports Event
+Sports Event #21,league_match,2026-06-24 02:20:17.010998,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #22,league_match,2026-04-06 02:20:17.011034,Abuja Stadium,University of Delta Sports Event
+Sports Event #23,league_match,2026-03-13 02:20:17.011070,Lagos Sports Complex,University of Delta Sports Event
+Sports Event #24,training,2026-03-22 02:20:17.011105,Kano Olympic Stadium,University of Delta Sports Event
+Sports Event #25,competition,2026-05-04 02:20:17.011142,Kano Olympic Stadium,University of Delta Sports Event
+Sports Event #26,tournament,2026-03-01 02:20:17.011178,Lagos Sports Complex,University of Delta Sports Event
+Sports Event #27,competition,2026-05-11 02:20:17.011215,Ibadan Sports Center,University of Delta Sports Event
+Sports Event #28,league_match,2026-05-05 02:20:17.011255,Benin Arena,University of Delta Sports Event
+Sports Event #29,training,2026-03-22 02:20:17.011291,Port Harcourt Arena,University of Delta Sports Event
+Sports Event #30,tournament,2026-05-20 02:20:17.011327,Benin Arena,University of Delta Sports Event

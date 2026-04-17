@@ -1,0 +1,119 @@
+{% extends "base_new.html" %}
+
+{% block title %}Home - APP Athlete Performance Predictor{% endblock %}
+
+{% block content %}
+<div class="dashboard-container">
+    <!-- Featured Banner -->
+    <section class="featured-banner mb-4">
+        <div class="banner-carousel">
+            <div class="banner-slide active">
+                <div class="banner-content">
+                    <h2>Peak Performance Zone</h2>
+                    <p>Track your athletes' best performances and potential</p>
+                    <a href="/athletes" class="btn-banner">View Athletes →</a>
+                </div>
+                <div class="banner-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="quick-stats mb-4">
+        <div class="stat-card stat-card-primary">
+            <div class="stat-number">{{ total_athletes }}</div>
+            <div class="stat-label">Athletes</div>
+            <div class="stat-icon"><i class="fas fa-users"></i></div>
+        </div>
+        <div class="stat-card stat-card-success">
+            <div class="stat-number">{{ total_events }}</div>
+            <div class="stat-label">Events</div>
+            <div class="stat-icon"><i class="fas fa-calendar"></i></div>
+        </div>
+        <div class="stat-card stat-card-warning">
+            <div class="stat-number">{{ total_injuries }}</div>
+            <div class="stat-label">Injuries</div>
+            <div class="stat-icon"><i class="fas fa-heartbeat"></i></div>
+        </div>
+        <div class="stat-card stat-card-info">
+            <div class="stat-number">{{ recent_injury_count }}</div>
+            <div class="stat-label">Recent</div>
+            <div class="stat-icon"><i class="fas fa-exclamation"></i></div>
+        </div>
+    </section>
+
+    <!-- Top Performers -->
+    <section class="section mb-4">
+        <h3 class="section-title">
+            <i class="fas fa-star"></i> Top Performers
+        </h3>
+        <div class="athletes-grid">
+            {% for athlete in top_performers %}
+            <a href="/athlete/{{ athlete.id }}" class="athlete-card">
+                <div class="athlete-card-img">
+                    <img src="https://via.placeholder.com/150?text={{ athlete.name|truncate(5) }}" alt="{{ athlete.name }}">
+                    <div class="athlete-badge">{{ athlete.performance_score }}%</div>
+                </div>
+                <div class="athlete-info">
+                    <h4>{{ athlete.name }}</h4>
+                    <p class="sport-tag">{{ athlete.sport }}</p>
+                    <div class="performance-bar">
+                        <div class="performance-fill" style="width: {{ athlete.performance_score }}%"></div>
+                    </div>
+                </div>
+            </a>
+            {% else %}
+            <p class="text-muted text-center">No athletes yet</p>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Recent Events -->
+    <section class="section mb-4">
+        <h3 class="section-title">
+            <i class="fas fa-calendar-check"></i> Upcoming Events
+        </h3>
+        <div class="events-list">
+            {% for event in recent_events %}
+            <a href="/events" class="event-item">
+                <div class="event-date">
+                    <span class="event-day">{{ event.date.strftime('%d') }}</span>
+                    <span class="event-month">{{ event.date.strftime('%b') }}</span>
+                </div>
+                <div class="event-details">
+                    <h5>{{ event.event_name }}</h5>
+                    <p><i class="fas fa-map-marker-alt"></i> {{ event.location }}</p>
+                </div>
+                <div class="event-arrow">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+            </a>
+            {% else %}
+            <p class="text-muted text-center">No events scheduled</p>
+            {% endfor %}
+        </div>
+    </section>
+
+    <!-- Export Options -->
+    <section class="section mb-4">
+        <h3 class="section-title">
+            <i class="fas fa-download"></i> Export Data
+        </h3>
+        <div class="export-grid">
+            <a href="/export/athletes" class="export-card">
+                <div class="export-icon"><i class="fas fa-users"></i></div>
+                <h5>Athlete Registry</h5>
+                <p>Download all athletes</p>
+            </a>
+            <a href="/export/predictions" class="export-card">
+                <div class="export-icon"><i class="fas fa-heartbeat"></i></div>
+                <h5>Risk Predictions</h5>
+                <p>Download predictions</p>
+            </a>
+        </div>
+    </section>
+</div>
+
+{% endblock %}
